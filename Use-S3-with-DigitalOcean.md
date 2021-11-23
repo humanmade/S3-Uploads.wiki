@@ -1,6 +1,7 @@
 # These are the two steps you need to take to get S3 to work with Digital Ocean Spaces.
 
 ## ADD THIS FILE TO mu-plugins folder in wp-content
+```test```
 `<?php
 /**
 * Plugin Name: S3 Uploads DigitalOcean Helper
