@@ -1,8 +1,8 @@
 # These are the two steps you need to take to get S3 to work with Digital Ocean Spaces.
 
 ## ADD THIS FILE TO mu-plugins folder in wp-content
-```test```
-`<?php
+
+```<?php
 /**
 * Plugin Name: S3 Uploads DigitalOcean Helper
 * Plugin URI: https://www.pixeldevs.io
@@ -20,10 +20,10 @@ add_filter( 's3_uploads_s3_client_params', function ( $params ) {
 		$params['debug'] = false; // Set to true if uploads are failing.
 	}
 	return $params;
-}, 5, 1 );`
+}, 5, 1 );```
 
 ## ADD THIS FILE TO mu-plugins folder in wp-content
-`define( 'S3_UPLOADS_BUCKET', 'aaaccdn' );
+```define( 'S3_UPLOADS_BUCKET', 'aaaccdn' );
 define( 'S3_UPLOADS_REGION', 'sfo3' ); // the s3 bucket region (excluding the rest of the URL)
 
 // You can set key and secret directly:
@@ -35,4 +35,4 @@ define( 'S3_UPLOADS_SECRET', 'ItsTheLargerOne' );
 define( 'S3_UPLOADS_USE_INSTANCE_PROFILE', true );
 
 define('S3_UPLOADS_BUCKET_URL', 'https://aaaccdn.sfo3.digitaloceanspaces.com');
-define('S3_UPLOADS_ENDPOINT', 'https://sfo3.digitaloceanspaces.com');`
+define('S3_UPLOADS_ENDPOINT', 'https://sfo3.digitaloceanspaces.com');```
