@@ -20,7 +20,8 @@ add_filter( 's3_uploads_s3_client_params', function ( $params ) {
 		$params['debug'] = false; // Set to true if uploads are failing.
 	}
 	return $params;
-}, 5, 1 );```
+}, 5, 1 );
+```
 
 ## ADD THIS FILE TO mu-plugins folder in wp-content
 ```define( 'S3_UPLOADS_BUCKET', 'aaaccdn' );
@@ -35,4 +36,5 @@ define( 'S3_UPLOADS_SECRET', 'ItsTheLargerOne' );
 define( 'S3_UPLOADS_USE_INSTANCE_PROFILE', true );
 
 define('S3_UPLOADS_BUCKET_URL', 'https://aaaccdn.sfo3.digitaloceanspaces.com');
-define('S3_UPLOADS_ENDPOINT', 'https://sfo3.digitaloceanspaces.com');```
+define('S3_UPLOADS_ENDPOINT', 'https://sfo3.digitaloceanspaces.com');
+```
